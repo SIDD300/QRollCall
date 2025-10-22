@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "796426710779",
+    "project_id": "qrollcall-75097",
+    "storage_bucket": "qrollcall-75097.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:796426710779:android:630fb5fb83e4b6dbbb0a5e",
+        "android_client_info": {
+          "package_name": "com.example.qrollcall"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBe6eTerKf9c594ZmXrpuy8Xa3hAEC5CZc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
